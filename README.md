@@ -1,0 +1,1 @@
+A streamlit app that filters and displays the product sales by category.
